@@ -46,6 +46,29 @@ The pipeline takes a `Sourcefilename` parameter (default: `sales_data.csv`).
 
 `Microsoft Fabric` · `Lakehouse` · `Data Factory` · `PySpark` · `Delta Lake` · `Fabric Warehouse` · `T-SQL` · `Power BI` · `DAX` · `Direct Lake` · `RLS`
 
+## 📁 Repository Structure
+
+```
+Sales-Dashboard-Fabric/
+├── README.md
+├── images/                  # Screenshots
+├── Notebooks/               # PySpark notebooks
+│   ├── 01_nb_load_to_delta.ipynb
+│   ├── 02_nb_transform_bronze_to_silver.ipynb
+│   ├── 03_nb_build_tables.ipynb
+│   └── 04_nb_build_gold_layer.ipynb
+└── Sales report.pbit        # Power BI report template
+```
+
+## 📓 Notebooks
+
+| Notebook | Layer | Purpose |
+|----------|-------|---------|
+| [`01_nb_load_to_delta`](Notebooks/01_nb_load_to_delta.ipynb) | Bronze | Loads raw sales data into Delta tables |
+| [`02_nb_transform_bronze_to_silver`](Notebooks/02_nb_transform_bronze_to_silver.ipynb) | Silver | Cleans, standardizes and enriches the data |
+| [`03_nb_build_tables`](Notebooks/03_nb_build_tables.ipynb) | Gold | Creates the fact and dimension tables (star schema) |
+| [`04_nb_build_gold_layer`](Notebooks/04_nb_build_gold_layer.ipynb) | Gold | Creates the summary Gold table for reporting |
+
 ## 🗄️ Data Model
 
 **Lakehouse (`lh_sales`)**
@@ -111,7 +134,7 @@ dim_product ── fact_sales ── dim_region
 
 ## 👤 Author
 
-**Nikita Poraiyar**
+**Nikita Poraiyar**<br>
 [LinkedIn](https://www.linkedin.com/in/nikita-poraiyar-35029622a/)
 
 If you found this project useful, feel free to ⭐ the repo and share your feedback!
