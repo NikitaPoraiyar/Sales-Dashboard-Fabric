@@ -88,7 +88,7 @@ dim_product ── fact_sales ── dim_region
     <td align="center"><b>Warehouse</b><br><img src="images/04-Warehouse.jpeg" alt="Warehouse"></td>
   </tr>
   <tr>
-    <td align="center" colspan="2"><b>App View</b><br><img src="images/05-AppView.jpeg" alt="App View" width="60%"></td>
+    <td align="center" colspan="2"><b>App View</b><br><img src="images/05-AppView.png" alt="App View" width="60%"></td>
   </tr>
 </table>
 
